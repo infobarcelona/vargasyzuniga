@@ -14,9 +14,9 @@
       --marengo: #ffffff;
       --marengo-light: #f1edeb;
       --celeste: #ffffff;
-      --celeste-dark: #2b65c0;
+      --celeste-dark: #dd281e;
       --white: #1d1d1b;
-      --accent: #1746a0;
+      --accent: #dd281e;
     }
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { width: 100%; height: 100%; -webkit-font-smoothing: antialiased; }
@@ -34,17 +34,17 @@
       flex-shrink: 0; z-index: 10; position: relative;
       box-shadow: 0 2px 8px rgba(0,0,0,0.12);
       background: #1d1d1b;
-      border-bottom: 1px solid rgba(23,70,160,0.08);
+      border-bottom: 1px solid rgba(221,40,30,0.08);
       display: flex; align-items: center; gap: 14px;
       padding: 16px;
     }
 
     #avatar {
       width: 80px; height: 80px; flex-shrink: 0;
-      border: 2px solid rgba(23,70,160,0.3);
+      border: 2px solid rgba(221,40,30,0.3);
       border-radius: 50%;
       overflow: hidden;
-      background: #f0f4fa;
+      background: #fdf0ef;
       display: flex; align-items: center; justify-content: center;
     }
     #avatar img { width: 100%; height: 100%; object-fit: cover; }
@@ -93,10 +93,10 @@
 
     .msg-avatar {
       width: 45px; height: 45px; flex-shrink: 0;
-      border: 1px solid rgba(43,101,192,0.4);
+      border: 1px solid rgba(221,40,30,0.4);
       border-radius: 50%;
       overflow: hidden; margin-bottom: 2px;
-      background: #f0f4fa;
+      background: #fdf0ef;
       display: flex; align-items: center; justify-content: center;
     }
     .msg-avatar img { width: 100%; height: 100%; object-fit: cover; }
@@ -111,7 +111,7 @@
       word-break: break-word; white-space: pre-wrap;
       animation: fadeUp 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
       border-radius: 16px;
-      border: 1px solid rgba(23,70,160,0.12);
+      border: 1px solid rgba(221,40,30,0.12);
       position: relative;
       box-shadow: 0 2px 8px rgba(0,0,0,0.12);
       color: #363636;
@@ -144,7 +144,7 @@
     }
     .typing-bubble span {
       width: 6px; height: 6px; border-radius: 50%;
-      background: #1746a0;
+      background: #dd281e;
       animation: bounce 1.2s infinite;
     }
     .typing-bubble span:nth-child(2){animation-delay:.2s}
@@ -160,22 +160,22 @@
       letter-spacing: 0.06em; text-transform: uppercase;
       background: var(--marengo);
     }
-    #branding a { color: rgba(23,70,160,0.5); text-decoration: none; }
+    #branding a { color: rgba(221,40,30,0.5); text-decoration: none; }
 
     /* ── INPUT ── */
     #input-area {
       flex-shrink: 0; z-index: 10; position: relative;
       box-shadow: 0 2px 8px rgba(0,0,0,0.12);
       background: var(--marengo);
-      border-top: 1px solid rgba(23,70,160,0.2);
+      border-top: 1px solid rgba(221,40,30,0.2);
       padding: 10px 14px 18px;
     }
     #input-row { display: flex; gap: 10px; align-items: flex-end; }
 
     #msg-input {
       flex: 1; min-width: 0;
-      background: #f0f4fa;
-      border: 1px solid rgba(43,101,192,0.4);
+      background: #fdf0ef;
+      border: 1px solid rgba(221,40,30,0.4);
       border-radius: 14px;
       padding: 10px 14px;
       color: var(--white);
@@ -198,7 +198,7 @@
       -webkit-tap-highlight-color: transparent;
       transition: background 0.15s;
     }
-    #send-btn:active:not(:disabled) { background: #123a82; }
+    #send-btn:active:not(:disabled) { background: #c82c25; }
     #send-btn:disabled { opacity: 0.35; }
     #send-btn svg { flex-shrink: 0; }
   </style>
