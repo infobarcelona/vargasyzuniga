@@ -815,10 +815,15 @@ connectDB()
     actualizarFechaElevenLabs();
     setInterval(actualizarFechaElevenLabs, 60 * 60 * 1000);
 
-    // Conexion de WhatsApp
-    iniciarWhatsApp(db).catch((err) => {
-      console.error('[WHATSAPP] Error al iniciar:', err.message);
-    });
+    // Conexion de WhatsApp: solo si WHATSAPP_ACTIVO=si (apagado por defecto,
+    // el bot de Vargas y Zuniga funciona solo incrustado en la pagina web)
+    if (process.env.WHATSAPP_ACTIVO === 'si') {
+      iniciarWhatsApp(db).catch((err) => {
+        console.error('[WHATSAPP] Error al iniciar:', err.message);
+      });
+    } else {
+      console.log('[WHATSAPP] Desactivado (WHATSAPP_ACTIVO no es "si").');
+    }
   })
   .catch((err) => {
     console.error('[SERVER] No se pudo conectar a MongoDB:', err.message);
